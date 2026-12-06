@@ -1,106 +1,50 @@
 {
-  "updatedAt": "2026-09-14T18:00:00Z",
+  "updatedAt": "2026-12-06T06:16:26Z",
   "articles": [
     {
-      "id": "kia-vw-lanzamientos-2026-09",
-      "title": "Kia y Volkswagen refuerzan su gama eléctrica y familiar para el cierre de 2026",
-      "summary": "Kia incorpora en Europa el K4 Sportswagon, versión familiar de su compacto coreano, junto a una actualización del Niro. Volkswagen suma el ID.Polo, un utilitario eléctrico con el diseño de su homólogo de combustión. Ambos lanzamientos llegan antes del Salón de París, que se celebra del 12 al 18 de octubre.",
-      "category": "lanzamientos",
-      "sourceName": "Motor1 España",
-      "sourceUrl": "https://es.motor1.com/news/784614/novedades-2026-calendario-completo-meses/",
-      "publishedAt": "2026-09-08T09:00:00Z",
-      "imageUrl": "https://uploads.vw-mms.de/system/production/images/vwn/088/546/images/4f07fd4677c95e405654e3ffdd25c5742639086f/DB2026AU00764_web_1600.jpg",
-      "imageCredit": "Foto: Volkswagen Newsroom"
-    },
-    {
-      "id": "espana-oleada-estrenos-2026-09",
-      "title": "Las marcas preparan una oleada de estrenos en España antes de fin de año",
-      "summary": "Varios fabricantes adelantan el lanzamiento de nuevos modelos en el mercado español para cerrar 2026 con mejor cuota, un movimiento que ya está afectando a los precios de las gamas actuales. La estrategia coincide con la respuesta del sector europeo al avance de las marcas chinas en el continente.",
-      "category": "lanzamientos",
-      "sourceName": "El Independiente",
-      "sourceUrl": "https://www.elindependiente.com/economia/2026/09/12/marcas-coches-aluvion-nuevos-modelos-espana-para-cerrar-2026/",
-      "publishedAt": "2026-09-12T07:30:00Z"
-    },
-    {
-      "id": "vw-jlr-recortes-2026-09",
-      "title": "Volkswagen y Jaguar Land Rover aceleran los recortes de empleo en Europa",
-      "summary": "El consejo de supervisión de Volkswagen aprobó eliminar 50.000 puestos adicionales, que se suman a los recortes anunciados desde finales de 2024, al tiempo que reconvierte su planta de Osnabrück a producción de defensa para salvar cerca de 1.400 empleos. Jaguar Land Rover confirmó por su parte 4.000 despidos en dos años y fabricará el nuevo Range Rover Electric en las líneas ya existentes de Solihull.",
-      "category": "manufactura",
-      "sourceName": "Automotive World",
-      "sourceUrl": "https://www.automotiveworld.com/intelligence-briefs/automotive-manufacturing-intelligence-brief-september-10-2026/",
-      "publishedAt": "2026-09-10T10:00:00Z"
-    },
-    {
-      "id": "acea-260-plantas-2026-09",
-      "title": "La UE y el Reino Unido mantienen 260 plantas de montaje de automóviles",
-      "summary": "El mapa interactivo de la patronal europea ACEA contabiliza 260 fábricas de ensamblaje y producción de automóviles operativas en la Unión Europea y el Reino Unido, una fotografía de la capacidad industrial del sector en plena reestructuración por la transición eléctrica y la competencia china.",
-      "category": "manufactura",
-      "sourceName": "ACEA",
-      "sourceUrl": "https://www.acea.auto/figure/interactive-map-automobile-assembly-and-production-plants-in-europe/",
-      "publishedAt": "2026-09-11T12:00:00Z"
-    },
-    {
-      "id": "china-cuota-europa-2026-07",
-      "title": "Las marcas chinas rozan el 10% de cuota en Europa mientras BMW, Mercedes y Volkswagen recortan previsiones",
-      "summary": "Pese a los aranceles, los fabricantes chinos han ampliado su presencia en el mercado europeo hasta acercarse al 10% de cuota, apoyados en una ventaja de costes y en su oferta de software. En paralelo, BMW, Mercedes-Benz y Volkswagen han rebajado sus previsiones de beneficio para 2026 pese a que las ventas del sector suben.",
-      "category": "mercado",
-      "sourceName": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/neilwinton/2026/07/09/european-new-car-sales-strong-but-china-reaping-the-benefits/",
-      "publishedAt": "2026-07-09T08:00:00Z"
-    },
-    {
-      "id": "ventas-europa-h1-2026",
-      "title": "El mercado europeo de coches crece un 6,1% en el primer semestre",
-      "summary": "Las matriculaciones en Europa alcanzaron 7.232.066 unidades en el primer semestre de 2026, un 6,1% más que un año antes, con los eléctricos de batería llegando al 22,2% de las ventas. Volkswagen y Stellantis se mantuvieron como los grupos más vendidos, con Skoda, Toyota y BMW entre las marcas más fuertes.",
+      "id": "brasil-ventas-noviembre-2026",
+      "title": "Brasil acelera sus matriculaciones de coches un 14% en noviembre",
+      "summary": "Fenabrave registró 272.806 vehículos matriculados en Brasil en noviembre, un 14,3% más que un año antes, aunque el mes tuvo dos días laborables menos que octubre. El acumulado de enero a noviembre supera los 5,2 millones de unidades, un 12,4% más que en el mismo periodo de 2025, y la patronal mantiene su previsión de cerrar el año con un crecimiento cercano al 13%.",
       "category": "ventas",
-      "sourceName": "Best Selling Cars",
-      "sourceUrl": "https://www.best-selling-cars.com/europe/2026-june-first-half-europe-best-selling-car-manufacturers-and-brands/",
-      "publishedAt": "2026-07-05T09:00:00Z"
+      "sourceName": "Mecânica Online",
+      "sourceUrl": "https://mecanicaonline.com.br/2026/12/mercado-de-veiculos-cresce-1245-ate-novembro/",
+      "publishedAt": "2026-12-03T10:00:00Z"
     },
     {
-      "id": "latam-ventas-2026-09",
-      "title": "Latinoamérica vende un 12% más de coches y México firma su mejor semestre desde 2005",
-      "summary": "La región comercializó 3.827.366 vehículos en los primeros siete meses de 2026, un 12,2% más que en 2025, con México en segundo lugar del ranking regional. Solo en el primer semestre, México vendió 754.394 vehículos ligeros nuevos, un 5,3% más interanual.",
+      "id": "mexico-ventas-noviembre-2026",
+      "title": "México registra su primera caída de ventas de coches en ocho meses",
+      "summary": "En noviembre se vendieron 145.573 vehículos ligeros nuevos en México, un 2,3% menos que un año antes según el INEGI, lo que rompe una racha de ocho meses consecutivos de subidas. Aun así, el acumulado de enero a noviembre alcanza un récord de 1.432.798 unidades, un 4% más que en el mismo periodo de 2025. Nissan lideró las ventas del mes, seguida de General Motors.",
       "category": "ventas",
-      "sourceName": "El Tiempo Monclova",
-      "sourceUrl": "https://eltiempomx.com/noticia/2026/ventas-de-autos-crecen-en-latinoamerica-mexico-ocupa-el-segundo-lugar-regional.html",
-      "publishedAt": "2026-09-05T11:00:00Z"
+      "sourceName": "Crónica",
+      "sourceUrl": "https://www.cronica.com.mx/nacional/2026/12/02/venta-de-autos-nuevos-rompe-record-en-mexico-suma-143-millones-de-unidades/",
+      "publishedAt": "2026-12-02T12:00:00Z"
     },
     {
-      "id": "brasil-mexico-produccion-2026-08",
-      "title": "Brasil prevé cerrar 2026 cerca de los 3 millones de matriculaciones",
-      "summary": "Brasil patentó 1.359.127 vehículos en el primer semestre de 2026, lo que ha llevado a fabricantes y concesionarios a revisar al alza sus previsiones anuales hacia un nivel no visto desde 2014. México, por su parte, produjo 969.294 unidades en el primer trimestre, un 0,5% más que un año antes.",
-      "category": "estadisticas",
-      "sourceName": "Tecnom",
-      "sourceUrl": "https://tecnom.ai/blog/mercado-automotriz-mexico-2026",
-      "publishedAt": "2026-08-20T10:00:00Z"
-    },
-    {
-      "id": "china-supera-japon-europa-2026-09",
-      "title": "Las marcas chinas superan por primera vez a las japonesas en ventas en Europa",
-      "summary": "En mayo, los fabricantes chinos vendieron en Europa más coches de pasajeros que sus rivales japoneses por primera vez, impulsados por el fuerte desempeño internacional de BYD. El adelantamiento confirma el rápido avance de las marcas chinas en un mercado donde Japón llevaba décadas como referencia.",
+      "id": "guangzhou-salon-2026-produccion",
+      "title": "El Salón de Guangzhou prioriza coches de producción frente a los conceptos en su edición de 2026",
+      "summary": "El Salón del Automóvil de Guangzhou, que cierra hoy tras una semana de exhibición, ha reunido 1.106 vehículos y 115 estrenos mundiales, con los fabricantes chinos centrados en modelos listos para la venta en lugar de prototipos conceptuales. El cambio de enfoque refleja una industria china que entra en una fase de consolidación, con marcas como BYD, Geely o Chery priorizando lanzamientos comerciales inmediatos frente a ejercicios de diseño futurista.",
       "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/chinese-automakers-overtake-japanese-rivals-in-europe-despite-ev-tariffs",
-      "publishedAt": "2026-09-09T06:00:00Z"
+      "sourceName": "CarNewsChina",
+      "sourceUrl": "https://carnewschina.com/2026/12/02/1106-vehicles-fewer-concepts-guangzhou-auto-show-2026-puts-production-cars-first/",
+      "publishedAt": "2026-12-02T08:00:00Z"
     },
     {
-      "id": "china-hibridos-japon-2026-09",
-      "title": "China desafía a Japón en híbridos, su terreno tradicional",
-      "summary": "Los fabricantes chinos están impulsando modelos híbridos para disputar a las marcas japonesas un segmento que estas dominaban desde hace años, en un giro estratégico dentro de la competencia asiática por la electrificación. El movimiento se suma al avance chino en baterías e inteligencia artificial aplicada al vehículo.",
-      "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/china-bets-on-hybrid-vehicles-in-challenge-to-japan-s-global-lead",
-      "publishedAt": "2026-09-11T06:30:00Z"
+      "id": "hyundai-mercury-concept-guangzhou-2026-11",
+      "title": "Hyundai desvela el Mercury Concept, su futuro SUV eléctrico de entrada para China",
+      "summary": "Hyundai presentó en el Salón de Guangzhou el Mercury Concept, un SUV eléctrico compacto pensado en exclusiva para el mercado chino, que adelanta el Ioniq M de producción previsto para la primera mitad de 2027. El prototipo, acabado en un tono verde amarillento llamado \"Citrine Neon\", incorpora conducción asistida de nivel 2++ y un asistente de inteligencia artificial integrado en el habitáculo. Es el tercer concepto que Hyundai desarrolla específicamente para China dentro de su ofensiva eléctrica local.",
+      "category": "lanzamientos",
+      "sourceName": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/business/companies/20261127/hyundai-motor-unveils-mercury-concept-to-accelerate-china-expansion",
+      "publishedAt": "2026-11-27T09:00:00Z"
     },
     {
-      "id": "eeuu-aranceles-coste-2026-09",
-      "title": "Los aranceles a los coches ya han costado 30.000 millones de dólares a los fabricantes en EE. UU.",
-      "summary": "Los gravámenes sobre vehículos importados y componentes han encarecido el precio medio de los automóviles en Estados Unidos un 10,4%, con subidas de hasta 8.900 dólares en modelos importados. Fabricantes y proveedores ya preparan su respuesta a nuevas decisiones arancelarias previstas para lo que resta de año.",
-      "category": "mercado",
-      "sourceName": "CBT News",
-      "sourceUrl": "https://www.cbtnews.com/auto-tariffs-add-30-billion-in-costs/",
-      "publishedAt": "2026-09-02T14:00:00Z"
+      "id": "volkswagen-conflicto-laboral-alemania-2026-11",
+      "title": "Los trabajadores de Volkswagen protestan con ataúdes ante el pulso salarial con la empresa",
+      "summary": "Unos 4.500 trabajadores de Volkswagen se manifestaron en Emden con ataúdes negros tras el fracaso de la primera ronda de negociación salarial, en protesta por la congelación de sueldos que la empresa plantea para 2027 y 2028. El sindicato IG Metall reclama una subida del 5% y advierte de huelgas a partir de enero si no hay acuerdo antes de que termine el año. La próxima ronda de conversaciones se celebrará el 15 de diciembre en la planta de Zwickau, una de las fábricas cuyo futuro está en juego.",
+      "category": "manufactura",
+      "sourceName": "Motor.es",
+      "sourceUrl": "https://www.motor.es/noticias/volkswagen-sindicatos-15-diciembre-2026117901.html",
+      "publishedAt": "2026-11-25T12:00:00Z"
     }
   ]
 }
