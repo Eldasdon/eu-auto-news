@@ -1,106 +1,59 @@
 {
-  "updatedAt": "2026-09-14T18:00:00Z",
+  "updatedAt": "2026-12-10T12:00:00Z",
   "articles": [
     {
-      "id": "kia-vw-lanzamientos-2026-09",
-      "title": "Kia y Volkswagen refuerzan su gama eléctrica y familiar para el cierre de 2026",
-      "summary": "Kia incorpora en Europa el K4 Sportswagon, versión familiar de su compacto coreano, junto a una actualización del Niro. Volkswagen suma el ID.Polo, un utilitario eléctrico con el diseño de su homólogo de combustión. Ambos lanzamientos llegan antes del Salón de París, que se celebra del 12 al 18 de octubre.",
-      "category": "lanzamientos",
-      "sourceName": "Motor1 España",
-      "sourceUrl": "https://es.motor1.com/news/784614/novedades-2026-calendario-completo-meses/",
-      "publishedAt": "2026-09-08T09:00:00Z",
-      "imageUrl": "https://uploads.vw-mms.de/system/production/images/vwn/088/546/images/4f07fd4677c95e405654e3ffdd25c5742639086f/DB2026AU00764_web_1600.jpg",
-      "imageCredit": "Foto: Volkswagen Newsroom"
-    },
-    {
-      "id": "espana-oleada-estrenos-2026-09",
-      "title": "Las marcas preparan una oleada de estrenos en España antes de fin de año",
-      "summary": "Varios fabricantes adelantan el lanzamiento de nuevos modelos en el mercado español para cerrar 2026 con mejor cuota, un movimiento que ya está afectando a los precios de las gamas actuales. La estrategia coincide con la respuesta del sector europeo al avance de las marcas chinas en el continente.",
-      "category": "lanzamientos",
-      "sourceName": "El Independiente",
-      "sourceUrl": "https://www.elindependiente.com/economia/2026/09/12/marcas-coches-aluvion-nuevos-modelos-espana-para-cerrar-2026/",
-      "publishedAt": "2026-09-12T07:30:00Z"
-    },
-    {
-      "id": "vw-jlr-recortes-2026-09",
-      "title": "Volkswagen y Jaguar Land Rover aceleran los recortes de empleo en Europa",
-      "summary": "El consejo de supervisión de Volkswagen aprobó eliminar 50.000 puestos adicionales, que se suman a los recortes anunciados desde finales de 2024, al tiempo que reconvierte su planta de Osnabrück a producción de defensa para salvar cerca de 1.400 empleos. Jaguar Land Rover confirmó por su parte 4.000 despidos en dos años y fabricará el nuevo Range Rover Electric en las líneas ya existentes de Solihull.",
+      "id": "toyota-nissan-honda-estandarizar-piezas-2026-11",
+      "title": "Toyota, Nissan y Honda acuerdan estandarizar piezas no visibles para abaratar costes",
+      "summary": "Toyota, Nissan y Honda anunciaron el 19 de noviembre un acuerdo para unificar los estándares técnicos de componentes que el cliente no ve, como el acero, los plásticos y el cableado. El objetivo es reducir costes de producción ante el avance de los fabricantes chinos, sin que ello implique piezas intercambiables ni motores o plataformas compartidas. Cada fabricante decidirá de forma independiente si adopta estos estándares comunes.",
       "category": "manufactura",
-      "sourceName": "Automotive World",
-      "sourceUrl": "https://www.automotiveworld.com/intelligence-briefs/automotive-manufacturing-intelligence-brief-september-10-2026/",
-      "publishedAt": "2026-09-10T10:00:00Z"
+      "sourceName": "Autocosmos Colombia",
+      "sourceUrl": "https://noticias.autocosmos.com.co/2026/11/23/toyota-nissan-y-honda-compartiran-estandares-para-fabricar-autos-mas-baratos",
+      "publishedAt": "2026-11-23T00:00:00Z"
     },
     {
-      "id": "acea-260-plantas-2026-09",
-      "title": "La UE y el Reino Unido mantienen 260 plantas de montaje de automóviles",
-      "summary": "El mapa interactivo de la patronal europea ACEA contabiliza 260 fábricas de ensamblaje y producción de automóviles operativas en la Unión Europea y el Reino Unido, una fotografía de la capacidad industrial del sector en plena reestructuración por la transición eléctrica y la competencia china.",
-      "category": "manufactura",
-      "sourceName": "ACEA",
-      "sourceUrl": "https://www.acea.auto/figure/interactive-map-automobile-assembly-and-production-plants-in-europe/",
-      "publishedAt": "2026-09-11T12:00:00Z"
-    },
-    {
-      "id": "china-cuota-europa-2026-07",
-      "title": "Las marcas chinas rozan el 10% de cuota en Europa mientras BMW, Mercedes y Volkswagen recortan previsiones",
-      "summary": "Pese a los aranceles, los fabricantes chinos han ampliado su presencia en el mercado europeo hasta acercarse al 10% de cuota, apoyados en una ventaja de costes y en su oferta de software. En paralelo, BMW, Mercedes-Benz y Volkswagen han rebajado sus previsiones de beneficio para 2026 pese a que las ventas del sector suben.",
+      "id": "eu-made-in-europe-toyota-hyundai-2026-12",
+      "title": "Las nuevas reglas \"Made in Europe\" de la UE amenazan con dejar fuera a Toyota y Hyundai",
+      "summary": "Bruselas prepara dentro de su Industrial Accelerator Act una normativa para favorecer a los vehículos fabricados en la UE frente a las importaciones chinas, pero un borrador en discusión deja fuera a Turquía, donde Toyota y Hyundai tienen plantas. Toyota, que importa la mayoría de los eléctricos que vende en Europa, reclama que se cuenten también el Reino Unido, Japón y Turquía como producción \"europea\". Hyundai dice que sigue revisando su estrategia ante un marco regulatorio que no entraría en vigor hasta 2028.",
       "category": "mercado",
-      "sourceName": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/neilwinton/2026/07/09/european-new-car-sales-strong-but-china-reaping-the-benefits/",
-      "publishedAt": "2026-07-09T08:00:00Z"
+      "sourceName": "BusinessDay (Reuters)",
+      "sourceUrl": "https://www.businessday.co.za/motoring/2026-12-03-toyota-and-hyundai-face-subsidy-squeeze-under-eu-made-in-europe-rules/",
+      "publishedAt": "2026-12-03T00:00:00Z"
     },
     {
-      "id": "ventas-europa-h1-2026",
-      "title": "El mercado europeo de coches crece un 6,1% en el primer semestre",
-      "summary": "Las matriculaciones en Europa alcanzaron 7.232.066 unidades en el primer semestre de 2026, un 6,1% más que un año antes, con los eléctricos de batería llegando al 22,2% de las ventas. Volkswagen y Stellantis se mantuvieron como los grupos más vendidos, con Skoda, Toyota y BMW entre las marcas más fuertes.",
-      "category": "ventas",
-      "sourceName": "Best Selling Cars",
-      "sourceUrl": "https://www.best-selling-cars.com/europe/2026-june-first-half-europe-best-selling-car-manufacturers-and-brands/",
-      "publishedAt": "2026-07-05T09:00:00Z"
+      "id": "japon-ventas-noviembre-2026",
+      "title": "El mercado de coches de Japón cae un 3,6% en noviembre, su segundo mes consecutivo a la baja",
+      "summary": "Las matriculaciones de vehículos nuevos en Japón bajaron a 356.247 unidades en noviembre, un 3,6% menos que un año antes, según datos de la patronal JAMA. La asociación atribuye la debilidad al deterioro de la confianza del consumidor por la presión del coste de la vida. Los eléctricos de batería representaron por primera vez en torno al 5% de las ventas del mes, justo antes de que termine el programa de subvenciones públicas que los impulsaba.",
+      "category": "asia",
+      "sourceName": "Just Auto",
+      "sourceUrl": "https://www.just-auto.com/news/japan-vehicle-sales-fall-4-in-november/",
+      "publishedAt": "2026-12-07T00:00:00Z"
     },
     {
-      "id": "latam-ventas-2026-09",
-      "title": "Latinoamérica vende un 12% más de coches y México firma su mejor semestre desde 2005",
-      "summary": "La región comercializó 3.827.366 vehículos en los primeros siete meses de 2026, un 12,2% más que en 2025, con México en segundo lugar del ranking regional. Solo en el primer semestre, México vendió 754.394 vehículos ligeros nuevos, un 5,3% más interanual.",
-      "category": "ventas",
-      "sourceName": "El Tiempo Monclova",
-      "sourceUrl": "https://eltiempomx.com/noticia/2026/ventas-de-autos-crecen-en-latinoamerica-mexico-ocupa-el-segundo-lugar-regional.html",
-      "publishedAt": "2026-09-05T11:00:00Z"
-    },
-    {
-      "id": "brasil-mexico-produccion-2026-08",
-      "title": "Brasil prevé cerrar 2026 cerca de los 3 millones de matriculaciones",
-      "summary": "Brasil patentó 1.359.127 vehículos en el primer semestre de 2026, lo que ha llevado a fabricantes y concesionarios a revisar al alza sus previsiones anuales hacia un nivel no visto desde 2014. México, por su parte, produjo 969.294 unidades en el primer trimestre, un 0,5% más que un año antes.",
+      "id": "alemania-kba-noviembre-2026-electricos",
+      "title": "Los eléctricos puros superan por primera vez a los híbridos en las matriculaciones alemanas de noviembre",
+      "summary": "La autoridad de tráfico alemana KBA matriculó 261.709 turismos nuevos en noviembre, un 4,4% más que un año antes, de los que 99.389 fueron eléctricos puros, un 78,3% más. Es la primera vez que los BEV superan en volumen a los híbridos (97.229 unidades), alcanzando una cuota del 38% del mercado. Las marcas chinas crecieron con fuerza en el mes mientras las alemanas retrocedieron ligeramente.",
       "category": "estadisticas",
-      "sourceName": "Tecnom",
-      "sourceUrl": "https://tecnom.ai/blog/mercado-automotriz-mexico-2026",
-      "publishedAt": "2026-08-20T10:00:00Z"
+      "sourceName": "Electrive.net",
+      "sourceUrl": "https://www.electrive.net/2026/12/07/fast-100-000-neue-elektroautos-in-deutschland-im-november/",
+      "publishedAt": "2026-12-07T00:00:00Z"
     },
     {
-      "id": "china-supera-japon-europa-2026-09",
-      "title": "Las marcas chinas superan por primera vez a las japonesas en ventas en Europa",
-      "summary": "En mayo, los fabricantes chinos vendieron en Europa más coches de pasajeros que sus rivales japoneses por primera vez, impulsados por el fuerte desempeño internacional de BYD. El adelantamiento confirma el rápido avance de las marcas chinas en un mercado donde Japón llevaba décadas como referencia.",
-      "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/chinese-automakers-overtake-japanese-rivals-in-europe-despite-ev-tariffs",
-      "publishedAt": "2026-09-09T06:00:00Z"
-    },
-    {
-      "id": "china-hibridos-japon-2026-09",
-      "title": "China desafía a Japón en híbridos, su terreno tradicional",
-      "summary": "Los fabricantes chinos están impulsando modelos híbridos para disputar a las marcas japonesas un segmento que estas dominaban desde hace años, en un giro estratégico dentro de la competencia asiática por la electrificación. El movimiento se suma al avance chino en baterías e inteligencia artificial aplicada al vehículo.",
-      "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/china-bets-on-hybrid-vehicles-in-challenge-to-japan-s-global-lead",
-      "publishedAt": "2026-09-11T06:30:00Z"
-    },
-    {
-      "id": "eeuu-aranceles-coste-2026-09",
-      "title": "Los aranceles a los coches ya han costado 30.000 millones de dólares a los fabricantes en EE. UU.",
-      "summary": "Los gravámenes sobre vehículos importados y componentes han encarecido el precio medio de los automóviles en Estados Unidos un 10,4%, con subidas de hasta 8.900 dólares en modelos importados. Fabricantes y proveedores ya preparan su respuesta a nuevas decisiones arancelarias previstas para lo que resta de año.",
+      "id": "eeuu-ventas-noviembre-2026",
+      "title": "Las ventas de coches caen un 8% en EE. UU. en noviembre, lastradas por el fin del crédito fiscal a los eléctricos",
+      "summary": "Los fabricantes vendieron en torno a 1,19 millones de coches y camionetas ligeras en Estados Unidos en noviembre, un 8% menos que un año antes, según cifras preliminares. La caída se explica en buena parte por el desplome de las entregas de eléctricos tras la expiración, a finales de septiembre, del crédito fiscal federal, lo que ha llevado a las marcas a reforzar los incentivos en modelos híbridos y de combustión para sostener la demanda.",
       "category": "mercado",
-      "sourceName": "CBT News",
-      "sourceUrl": "https://www.cbtnews.com/auto-tariffs-add-30-billion-in-costs/",
-      "publishedAt": "2026-09-02T14:00:00Z"
+      "sourceName": "CarPro",
+      "sourceUrl": "https://www.carpro.com/blog/november-2026-national-auto-sales",
+      "publishedAt": "2026-12-07T00:00:00Z"
+    },
+    {
+      "id": "xpeng-nuevo-p7-europa-2026-11",
+      "title": "Xpeng presenta la nueva generación del P7 y elige Europa como primer mercado fuera de China",
+      "summary": "Xpeng presentó en el Salón de Guangzhou la nueva generación de su berlina eléctrica P7, equipada con su plataforma de computación Turing y una nueva generación de sistemas de conducción asistida. La marca confirmó que Europa será su primer mercado de venta fuera de China para este modelo, aunque las especificaciones y precios concretos para el continente no se conocerán hasta principios de 2027. Este nuevo P7 es un modelo distinto del P7+, que ya se vende en Europa desde 2026.",
+      "category": "lanzamientos",
+      "sourceName": "Auto Motor und Sport",
+      "sourceUrl": "https://www.auto-motor-und-sport.de/elektroauto/xpeng-p7-kommt-nach-europa-elektro-china-sportlimousine-startet-2027/",
+      "publishedAt": "2026-11-30T00:00:00Z"
     }
   ]
 }
