@@ -1,106 +1,41 @@
 {
-  "updatedAt": "2026-09-14T18:00:00Z",
+  "updatedAt": "2026-12-16T18:17:15Z",
   "articles": [
     {
-      "id": "kia-vw-lanzamientos-2026-09",
-      "title": "Kia y Volkswagen refuerzan su gama eléctrica y familiar para el cierre de 2026",
-      "summary": "Kia incorpora en Europa el K4 Sportswagon, versión familiar de su compacto coreano, junto a una actualización del Niro. Volkswagen suma el ID.Polo, un utilitario eléctrico con el diseño de su homólogo de combustión. Ambos lanzamientos llegan antes del Salón de París, que se celebra del 12 al 18 de octubre.",
-      "category": "lanzamientos",
-      "sourceName": "Motor1 España",
-      "sourceUrl": "https://es.motor1.com/news/784614/novedades-2026-calendario-completo-meses/",
-      "publishedAt": "2026-09-08T09:00:00Z",
-      "imageUrl": "https://uploads.vw-mms.de/system/production/images/vwn/088/546/images/4f07fd4677c95e405654e3ffdd25c5742639086f/DB2026AU00764_web_1600.jpg",
-      "imageCredit": "Foto: Volkswagen Newsroom"
-    },
-    {
-      "id": "espana-oleada-estrenos-2026-09",
-      "title": "Las marcas preparan una oleada de estrenos en España antes de fin de año",
-      "summary": "Varios fabricantes adelantan el lanzamiento de nuevos modelos en el mercado español para cerrar 2026 con mejor cuota, un movimiento que ya está afectando a los precios de las gamas actuales. La estrategia coincide con la respuesta del sector europeo al avance de las marcas chinas en el continente.",
-      "category": "lanzamientos",
-      "sourceName": "El Independiente",
-      "sourceUrl": "https://www.elindependiente.com/economia/2026/09/12/marcas-coches-aluvion-nuevos-modelos-espana-para-cerrar-2026/",
-      "publishedAt": "2026-09-12T07:30:00Z"
-    },
-    {
-      "id": "vw-jlr-recortes-2026-09",
-      "title": "Volkswagen y Jaguar Land Rover aceleran los recortes de empleo en Europa",
-      "summary": "El consejo de supervisión de Volkswagen aprobó eliminar 50.000 puestos adicionales, que se suman a los recortes anunciados desde finales de 2024, al tiempo que reconvierte su planta de Osnabrück a producción de defensa para salvar cerca de 1.400 empleos. Jaguar Land Rover confirmó por su parte 4.000 despidos en dos años y fabricará el nuevo Range Rover Electric en las líneas ya existentes de Solihull.",
-      "category": "manufactura",
-      "sourceName": "Automotive World",
-      "sourceUrl": "https://www.automotiveworld.com/intelligence-briefs/automotive-manufacturing-intelligence-brief-september-10-2026/",
-      "publishedAt": "2026-09-10T10:00:00Z"
-    },
-    {
-      "id": "acea-260-plantas-2026-09",
-      "title": "La UE y el Reino Unido mantienen 260 plantas de montaje de automóviles",
-      "summary": "El mapa interactivo de la patronal europea ACEA contabiliza 260 fábricas de ensamblaje y producción de automóviles operativas en la Unión Europea y el Reino Unido, una fotografía de la capacidad industrial del sector en plena reestructuración por la transición eléctrica y la competencia china.",
-      "category": "manufactura",
-      "sourceName": "ACEA",
-      "sourceUrl": "https://www.acea.auto/figure/interactive-map-automobile-assembly-and-production-plants-in-europe/",
-      "publishedAt": "2026-09-11T12:00:00Z"
-    },
-    {
-      "id": "china-cuota-europa-2026-07",
-      "title": "Las marcas chinas rozan el 10% de cuota en Europa mientras BMW, Mercedes y Volkswagen recortan previsiones",
-      "summary": "Pese a los aranceles, los fabricantes chinos han ampliado su presencia en el mercado europeo hasta acercarse al 10% de cuota, apoyados en una ventaja de costes y en su oferta de software. En paralelo, BMW, Mercedes-Benz y Volkswagen han rebajado sus previsiones de beneficio para 2026 pese a que las ventas del sector suben.",
+      "id": "ue-made-in-europe-vote-parlamento-2026-12",
+      "title": "La Eurocámara respalda endurecer las reglas \"Made in Europe\" para el coche, pese a las amenazas de China",
+      "summary": "El Parlamento Europeo respaldó el 14 de diciembre, en sus comisiones competentes, un endurecimiento de las reglas \"Made in Europe\" para la industria del automóvil dentro de la Ley de Aceleración Industrial. El texto exige que en torno al 75% de los componentes de un vehículo, sin contar la batería, se fabriquen en Europa para acceder a contratos públicos y ayudas, aunque permite contar como europeos los eléctricos ensamblados en Reino Unido y ciertos componentes procedentes de Japón y Corea del Sur. China ha amenazado con represalias y fabricantes alemanes, como BMW, advierten de que una normativa de contenido local demasiado rígida podría restar competitividad al sector. Los Veintisiete debían fijar su propia posición común el 16 de diciembre, paso previo a las negociaciones finales con la Eurocámara.",
       "category": "mercado",
-      "sourceName": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/neilwinton/2026/07/09/european-new-car-sales-strong-but-china-reaping-the-benefits/",
-      "publishedAt": "2026-07-09T08:00:00Z"
+      "sourceName": "Euronews",
+      "sourceUrl": "https://euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats",
+      "publishedAt": "2026-12-14T15:00:00Z"
     },
     {
-      "id": "ventas-europa-h1-2026",
-      "title": "El mercado europeo de coches crece un 6,1% en el primer semestre",
-      "summary": "Las matriculaciones en Europa alcanzaron 7.232.066 unidades en el primer semestre de 2026, un 6,1% más que un año antes, con los eléctricos de batería llegando al 22,2% de las ventas. Volkswagen y Stellantis se mantuvieron como los grupos más vendidos, con Skoda, Toyota y BMW entre las marcas más fuertes.",
-      "category": "ventas",
-      "sourceName": "Best Selling Cars",
-      "sourceUrl": "https://www.best-selling-cars.com/europe/2026-june-first-half-europe-best-selling-car-manufacturers-and-brands/",
-      "publishedAt": "2026-07-05T09:00:00Z"
+      "id": "stellantis-paradas-plantas-norteamerica-2026-12",
+      "title": "Stellantis parará la producción en nueve plantas de Norteamérica para reducir inventario",
+      "summary": "Stellantis anunció el 14 de diciembre que detendrá la producción en nueve plantas de montaje de Estados Unidos, Canadá y México durante el primer trimestre de 2027, a partir de la semana del 4 de enero, para reducir el exceso de inventario y recortar costes. La planta canadiense de Windsor será la más afectada, con ocho semanas de parón, seguida de la mexicana de Toluca, con seis semanas. La medida se enmarca en el plan de reestructuración del consejero delegado Antonio Filosa, después de que la consultora Cox Automotive señalara que las existencias de Jeep y Ram en los concesionarios superan ampliamente la media del sector. Las acciones de la compañía cayeron con fuerza tras conocerse la noticia.",
+      "category": "manufactura",
+      "sourceName": "Transport Topics",
+      "sourceUrl": "https://www.ttnews.com/articles/stellantis-idle-plants",
+      "publishedAt": "2026-12-14T18:00:00Z"
     },
     {
-      "id": "latam-ventas-2026-09",
-      "title": "Latinoamérica vende un 12% más de coches y México firma su mejor semestre desde 2005",
-      "summary": "La región comercializó 3.827.366 vehículos en los primeros siete meses de 2026, un 12,2% más que en 2025, con México en segundo lugar del ranking regional. Solo en el primer semestre, México vendió 754.394 vehículos ligeros nuevos, un 5,3% más interanual.",
-      "category": "ventas",
-      "sourceName": "El Tiempo Monclova",
-      "sourceUrl": "https://eltiempomx.com/noticia/2026/ventas-de-autos-crecen-en-latinoamerica-mexico-ocupa-el-segundo-lugar-regional.html",
-      "publishedAt": "2026-09-05T11:00:00Z"
+      "id": "ferrari-499p2-hypercar-2026-12",
+      "title": "Ferrari desvela el nombre de su nuevo hypercar para el Mundial de Resistencia 2027: el 499P2",
+      "summary": "Ferrari confirmó el 4 de diciembre el nombre de su futuro prototipo para el Mundial de Resistencia (WEC) de 2027, el 499P2, sucesor del 499P que compitió entre 2023 y 2026 y que encadenó tres victorias consecutivas en las 24 Horas de Le Mans además de los títulos de pilotos y constructores de 2025. La denominación sigue la tradición de la marca de nombrar sus prototipos con las siglas P2, P3 o P4 según la generación. El nuevo hypercar se presentará oficialmente los días 8 y 9 de febrero de 2027 y debutará en la primera carrera de la temporada, las 1812 km de Qatar, entre el 26 y el 28 de marzo.",
+      "category": "lanzamientos",
+      "sourceName": "Racer",
+      "sourceUrl": "https://racer.com/2026/12/04/ferrari-set-to-launch-499-p2-hypercar-in-2027",
+      "publishedAt": "2026-12-04T10:00:00Z"
     },
     {
-      "id": "brasil-mexico-produccion-2026-08",
-      "title": "Brasil prevé cerrar 2026 cerca de los 3 millones de matriculaciones",
-      "summary": "Brasil patentó 1.359.127 vehículos en el primer semestre de 2026, lo que ha llevado a fabricantes y concesionarios a revisar al alza sus previsiones anuales hacia un nivel no visto desde 2014. México, por su parte, produjo 969.294 unidades en el primer trimestre, un 0,5% más que un año antes.",
-      "category": "estadisticas",
-      "sourceName": "Tecnom",
-      "sourceUrl": "https://tecnom.ai/blog/mercado-automotriz-mexico-2026",
-      "publishedAt": "2026-08-20T10:00:00Z"
-    },
-    {
-      "id": "china-supera-japon-europa-2026-09",
-      "title": "Las marcas chinas superan por primera vez a las japonesas en ventas en Europa",
-      "summary": "En mayo, los fabricantes chinos vendieron en Europa más coches de pasajeros que sus rivales japoneses por primera vez, impulsados por el fuerte desempeño internacional de BYD. El adelantamiento confirma el rápido avance de las marcas chinas en un mercado donde Japón llevaba décadas como referencia.",
+      "id": "geely-supera-chery-exportaciones-noviembre-2026-12",
+      "title": "Geely adelanta a Chery como segundo mayor exportador chino de eléctricos en noviembre",
+      "summary": "Geely superó a Chery en noviembre como segundo mayor exportador chino de vehículos eléctricos de pasajeros, con 78.736 unidades frente a las 72.854 de su rival, según datos recogidos por CnEVPost. Geely multiplicó por más de cinco sus envíos interanuales y amplió su ventaja mensual tras haber ido por detrás de Chery en octubre. BYD siguió liderando el mercado exportador chino con 168.429 unidades, un 30,7% de cuota, mientras que en el acumulado de los once primeros meses del año Chery mantiene todavía la primera posición entre ambos rivales.",
       "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/chinese-automakers-overtake-japanese-rivals-in-europe-despite-ev-tariffs",
-      "publishedAt": "2026-09-09T06:00:00Z"
-    },
-    {
-      "id": "china-hibridos-japon-2026-09",
-      "title": "China desafía a Japón en híbridos, su terreno tradicional",
-      "summary": "Los fabricantes chinos están impulsando modelos híbridos para disputar a las marcas japonesas un segmento que estas dominaban desde hace años, en un giro estratégico dentro de la competencia asiática por la electrificación. El movimiento se suma al avance chino en baterías e inteligencia artificial aplicada al vehículo.",
-      "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/china-bets-on-hybrid-vehicles-in-challenge-to-japan-s-global-lead",
-      "publishedAt": "2026-09-11T06:30:00Z"
-    },
-    {
-      "id": "eeuu-aranceles-coste-2026-09",
-      "title": "Los aranceles a los coches ya han costado 30.000 millones de dólares a los fabricantes en EE. UU.",
-      "summary": "Los gravámenes sobre vehículos importados y componentes han encarecido el precio medio de los automóviles en Estados Unidos un 10,4%, con subidas de hasta 8.900 dólares en modelos importados. Fabricantes y proveedores ya preparan su respuesta a nuevas decisiones arancelarias previstas para lo que resta de año.",
-      "category": "mercado",
-      "sourceName": "CBT News",
-      "sourceUrl": "https://www.cbtnews.com/auto-tariffs-add-30-billion-in-costs/",
-      "publishedAt": "2026-09-02T14:00:00Z"
+      "sourceName": "CnEVPost",
+      "sourceUrl": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports/",
+      "publishedAt": "2026-12-09T08:00:00Z"
     }
   ]
 }
