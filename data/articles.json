@@ -1,106 +1,59 @@
 {
-  "updatedAt": "2026-09-14T18:00:00Z",
+  "updatedAt": "2026-12-17T18:20:08Z",
   "articles": [
     {
-      "id": "kia-vw-lanzamientos-2026-09",
-      "title": "Kia y Volkswagen refuerzan su gama eléctrica y familiar para el cierre de 2026",
-      "summary": "Kia incorpora en Europa el K4 Sportswagon, versión familiar de su compacto coreano, junto a una actualización del Niro. Volkswagen suma el ID.Polo, un utilitario eléctrico con el diseño de su homólogo de combustión. Ambos lanzamientos llegan antes del Salón de París, que se celebra del 12 al 18 de octubre.",
-      "category": "lanzamientos",
-      "sourceName": "Motor1 España",
-      "sourceUrl": "https://es.motor1.com/news/784614/novedades-2026-calendario-completo-meses/",
-      "publishedAt": "2026-09-08T09:00:00Z",
-      "imageUrl": "https://uploads.vw-mms.de/system/production/images/vwn/088/546/images/4f07fd4677c95e405654e3ffdd25c5742639086f/DB2026AU00764_web_1600.jpg",
-      "imageCredit": "Foto: Volkswagen Newsroom"
-    },
-    {
-      "id": "espana-oleada-estrenos-2026-09",
-      "title": "Las marcas preparan una oleada de estrenos en España antes de fin de año",
-      "summary": "Varios fabricantes adelantan el lanzamiento de nuevos modelos en el mercado español para cerrar 2026 con mejor cuota, un movimiento que ya está afectando a los precios de las gamas actuales. La estrategia coincide con la respuesta del sector europeo al avance de las marcas chinas en el continente.",
-      "category": "lanzamientos",
-      "sourceName": "El Independiente",
-      "sourceUrl": "https://www.elindependiente.com/economia/2026/09/12/marcas-coches-aluvion-nuevos-modelos-espana-para-cerrar-2026/",
-      "publishedAt": "2026-09-12T07:30:00Z"
-    },
-    {
-      "id": "vw-jlr-recortes-2026-09",
-      "title": "Volkswagen y Jaguar Land Rover aceleran los recortes de empleo en Europa",
-      "summary": "El consejo de supervisión de Volkswagen aprobó eliminar 50.000 puestos adicionales, que se suman a los recortes anunciados desde finales de 2024, al tiempo que reconvierte su planta de Osnabrück a producción de defensa para salvar cerca de 1.400 empleos. Jaguar Land Rover confirmó por su parte 4.000 despidos en dos años y fabricará el nuevo Range Rover Electric en las líneas ya existentes de Solihull.",
-      "category": "manufactura",
-      "sourceName": "Automotive World",
-      "sourceUrl": "https://www.automotiveworld.com/intelligence-briefs/automotive-manufacturing-intelligence-brief-september-10-2026/",
-      "publishedAt": "2026-09-10T10:00:00Z"
-    },
-    {
-      "id": "acea-260-plantas-2026-09",
-      "title": "La UE y el Reino Unido mantienen 260 plantas de montaje de automóviles",
-      "summary": "El mapa interactivo de la patronal europea ACEA contabiliza 260 fábricas de ensamblaje y producción de automóviles operativas en la Unión Europea y el Reino Unido, una fotografía de la capacidad industrial del sector en plena reestructuración por la transición eléctrica y la competencia china.",
-      "category": "manufactura",
-      "sourceName": "ACEA",
-      "sourceUrl": "https://www.acea.auto/figure/interactive-map-automobile-assembly-and-production-plants-in-europe/",
-      "publishedAt": "2026-09-11T12:00:00Z"
-    },
-    {
-      "id": "china-cuota-europa-2026-07",
-      "title": "Las marcas chinas rozan el 10% de cuota en Europa mientras BMW, Mercedes y Volkswagen recortan previsiones",
-      "summary": "Pese a los aranceles, los fabricantes chinos han ampliado su presencia en el mercado europeo hasta acercarse al 10% de cuota, apoyados en una ventaja de costes y en su oferta de software. En paralelo, BMW, Mercedes-Benz y Volkswagen han rebajado sus previsiones de beneficio para 2026 pese a que las ventas del sector suben.",
+      "id": "ue-parlamento-combustion-2026-12",
+      "title": "La Eurocámara vota suavizar el fin de los motores de combustión en 2035",
+      "summary": "El Parlamento Europeo aprobó el 15 de diciembre en Estrasburgo su posición de negociación sobre las emisiones de CO2 de los turismos a partir de 2035, con 363 votos a favor, 189 en contra y 102 abstenciones. El texto rebaja el objetivo de reducción desde el 100% hasta el 95%, de los que hasta 7,5 puntos podrán cubrirse con créditos por el uso de acero bajo en emisiones fabricado en la UE, lo que en la práctica abre la puerta a seguir matriculando coches de combustión después de esa fecha. La Eurocámara debe negociar ahora esta posición con el Consejo, que todavía no ha fijado su postura definitiva, y organizaciones ecologistas como Transport & Environment ya han criticado la votación por considerar que debilita los objetivos climáticos del sector.",
       "category": "mercado",
-      "sourceName": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/neilwinton/2026/07/09/european-new-car-sales-strong-but-china-reaping-the-benefits/",
-      "publishedAt": "2026-07-09T08:00:00Z"
+      "sourceName": "Euronews",
+      "sourceUrl": "https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban",
+      "publishedAt": "2026-12-15T12:00:00Z"
     },
     {
-      "id": "ventas-europa-h1-2026",
-      "title": "El mercado europeo de coches crece un 6,1% en el primer semestre",
-      "summary": "Las matriculaciones en Europa alcanzaron 7.232.066 unidades en el primer semestre de 2026, un 6,1% más que un año antes, con los eléctricos de batería llegando al 22,2% de las ventas. Volkswagen y Stellantis se mantuvieron como los grupos más vendidos, con Skoda, Toyota y BMW entre las marcas más fuertes.",
-      "category": "ventas",
-      "sourceName": "Best Selling Cars",
-      "sourceUrl": "https://www.best-selling-cars.com/europe/2026-june-first-half-europe-best-selling-car-manufacturers-and-brands/",
-      "publishedAt": "2026-07-05T09:00:00Z"
+      "id": "bmw-m3-electrico-ces-2027",
+      "title": "BMW confirma la presentación mundial del M3 eléctrico en el CES 2027",
+      "summary": "BMW anunció el 14 de diciembre que el primer M3 totalmente eléctrico debutará el 6 de enero de 2027 en el CES de Las Vegas, con retransmisión en directo a través de YouTube. Las cifras preliminares apuntan a cuatro motores eléctricos con una potencia combinada en torno a 625 kW (unos 850 CV) y una autonomía estimada de alrededor de 480 km según el ciclo EPA, aunque la marca aún no ha publicado datos definitivos de peso o aceleración. BMW abrirá su stand del CES al público del 6 al 9 de enero, con paseos de cortesía en el modelo y un simulador de conducción M, mientras sigue desarrollando en paralelo una versión de combustión del M3.",
+      "category": "lanzamientos",
+      "sourceName": "Motor1",
+      "sourceUrl": "https://motor1.com/news/818807/bmw-m3-ev-debut-date-2027/",
+      "publishedAt": "2026-12-14T10:00:00Z"
     },
     {
-      "id": "latam-ventas-2026-09",
-      "title": "Latinoamérica vende un 12% más de coches y México firma su mejor semestre desde 2005",
-      "summary": "La región comercializó 3.827.366 vehículos en los primeros siete meses de 2026, un 12,2% más que en 2025, con México en segundo lugar del ranking regional. Solo en el primer semestre, México vendió 754.394 vehículos ligeros nuevos, un 5,3% más interanual.",
-      "category": "ventas",
-      "sourceName": "El Tiempo Monclova",
-      "sourceUrl": "https://eltiempomx.com/noticia/2026/ventas-de-autos-crecen-en-latinoamerica-mexico-ocupa-el-segundo-lugar-regional.html",
-      "publishedAt": "2026-09-05T11:00:00Z"
+      "id": "jeep-recon-salon-bruselas-2027",
+      "title": "El Jeep Recon eléctrico confirma su debut europeo en el Salón de Bruselas",
+      "summary": "Jeep confirmó que el Recon, su todoterreno 100% eléctrico, hará su primera aparición en Europa en la 103ª edición del Salón del Automóvil de Bruselas, que se celebrará del 8 al 17 de enero de 2027. El modelo monta dos motores eléctricos, uno por eje, de 250 kW cada uno para ofrecer tracción total permanente, con cifras de potencia combinada citadas entre 650 y 670 CV según el mercado y una batería de en torno a 100 kWh. Jeep llevará también al salón las versiones Night Eagle del Avenger y del Compass, y prevé iniciar la comercialización del Recon en Europa a principios de 2027.",
+      "category": "lanzamientos",
+      "sourceName": "Motor.es",
+      "sourceUrl": "https://www.motor.es/noticias/jeep-recon-debut-europa-salon-bruselas-2026118304.html",
+      "publishedAt": "2026-12-14T10:00:00Z"
     },
     {
-      "id": "brasil-mexico-produccion-2026-08",
-      "title": "Brasil prevé cerrar 2026 cerca de los 3 millones de matriculaciones",
-      "summary": "Brasil patentó 1.359.127 vehículos en el primer semestre de 2026, lo que ha llevado a fabricantes y concesionarios a revisar al alza sus previsiones anuales hacia un nivel no visto desde 2014. México, por su parte, produjo 969.294 unidades en el primer trimestre, un 0,5% más que un año antes.",
-      "category": "estadisticas",
-      "sourceName": "Tecnom",
-      "sourceUrl": "https://tecnom.ai/blog/mercado-automotriz-mexico-2026",
-      "publishedAt": "2026-08-20T10:00:00Z"
+      "id": "hyundai-inversion-nosovice-2026-12",
+      "title": "Hyundai invertirá 820 millones de euros en su planta checa de Nošovice",
+      "summary": "El Ministerio de Industria y Comercio de la República Checa confirmó que Hyundai invertirá unos 820 millones de euros, en torno a 21.000 millones de coronas checas, entre 2027 y 2030 para modernizar y ampliar su planta de Nošovice. El anuncio llegó tras una reunión del ministro checo con la cúpula de Hyundai en Corea del Sur, y la compañía prevé fabricar allí nuevas generaciones de vehículos eléctricos a lo largo de la próxima década. La fábrica, operativa desde 2020 como centro de producción de eléctricos del grupo, ensambló 276.175 vehículos en 2025, y el Gobierno checo no contempla por ahora incentivos públicos adicionales para este proyecto.",
+      "category": "manufactura",
+      "sourceName": "Electrive",
+      "sourceUrl": "https://electrive.com/2026/12/14/hyundai-to-invest-e820-million-in-czech-plant",
+      "publishedAt": "2026-12-14T09:00:00Z"
     },
     {
-      "id": "china-supera-japon-europa-2026-09",
-      "title": "Las marcas chinas superan por primera vez a las japonesas en ventas en Europa",
-      "summary": "En mayo, los fabricantes chinos vendieron en Europa más coches de pasajeros que sus rivales japoneses por primera vez, impulsados por el fuerte desempeño internacional de BYD. El adelantamiento confirma el rápido avance de las marcas chinas en un mercado donde Japón llevaba décadas como referencia.",
+      "id": "vw-lambda-51-chips-dresden-2026-12",
+      "title": "Volkswagen desarrollará sus propios chips para coches definidos por software desde Dresde",
+      "summary": "Volkswagen anunció el programa \"Lambda 51°\", una familia propia de systems-on-chip que desarrollará junto a varios socios tecnológicos internacionales para sus futuros vehículos definidos por software. La antigua Fábrica Transparente de Dresde, situada junto al clúster de microelectrónica Silicon Saxony, se convertirá en el centro de investigación y diseño del proyecto, aunque la fabricación de los chips se externalizará a terceros. El nombre combina el símbolo de la longitud de onda (lambda) con la latitud norte de Dresde, y los primeros vehículos equipados con estos chips llegarían en la primera mitad de la década de 2030. El grupo cita a Horizon Robotics entre sus socios y vincula el proyecto con su trabajo previo en chips a través de su filial china CARIZON.",
+      "category": "manufactura",
+      "sourceName": "Electrive",
+      "sourceUrl": "https://electrive.com/2026/12/11/vw-plant-in-dresden-to-develop-its-own-chips-for-software-defined-vehicles",
+      "publishedAt": "2026-12-11T09:00:00Z"
+    },
+    {
+      "id": "lynk-co-suv-rival-xiaomi-yu7-2026-12",
+      "title": "Lynk & Co prepara un SUV deportivo eléctrico para rivalizar con el Xiaomi YU7",
+      "summary": "Lynk & Co, marca de Geely, mostró un adelanto de un nuevo SUV eléctrico de altas prestaciones pensado para competir con el Xiaomi YU7, que se convirtió en referencia de ese segmento en China tras su lanzamiento. El teaser, difundido junto a la presentación del buque insignia 900L, recupera el lenguaje de diseño \"Time to Shine\" del concept GT mostrado en abril, con aletas traseras marcadas, techo inclinado con alerón activo y un sensor LiDAR integrado en el techo. La marca no ha revelado todavía potencia, precio ni fecha de lanzamiento, en un momento en que su gama de once modelos no logra frenar la caída de ventas en China, donde rivales como el Voyah Passion S y el Chery Luxeed RX ya compiten en el mismo segmento.",
       "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/chinese-automakers-overtake-japanese-rivals-in-europe-despite-ev-tariffs",
-      "publishedAt": "2026-09-09T06:00:00Z"
-    },
-    {
-      "id": "china-hibridos-japon-2026-09",
-      "title": "China desafía a Japón en híbridos, su terreno tradicional",
-      "summary": "Los fabricantes chinos están impulsando modelos híbridos para disputar a las marcas japonesas un segmento que estas dominaban desde hace años, en un giro estratégico dentro de la competencia asiática por la electrificación. El movimiento se suma al avance chino en baterías e inteligencia artificial aplicada al vehículo.",
-      "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/china-bets-on-hybrid-vehicles-in-challenge-to-japan-s-global-lead",
-      "publishedAt": "2026-09-11T06:30:00Z"
-    },
-    {
-      "id": "eeuu-aranceles-coste-2026-09",
-      "title": "Los aranceles a los coches ya han costado 30.000 millones de dólares a los fabricantes en EE. UU.",
-      "summary": "Los gravámenes sobre vehículos importados y componentes han encarecido el precio medio de los automóviles en Estados Unidos un 10,4%, con subidas de hasta 8.900 dólares en modelos importados. Fabricantes y proveedores ya preparan su respuesta a nuevas decisiones arancelarias previstas para lo que resta de año.",
-      "category": "mercado",
-      "sourceName": "CBT News",
-      "sourceUrl": "https://www.cbtnews.com/auto-tariffs-add-30-billion-in-costs/",
-      "publishedAt": "2026-09-02T14:00:00Z"
+      "sourceName": "CarNewsChina",
+      "sourceUrl": "https://carnewschina.com/2026/12/14/geelys-lynk-co-to-launch-the-xiaomi-yu7-rival-amid-sales-decline/",
+      "publishedAt": "2026-12-14T08:00:00Z"
     }
   ]
 }
