@@ -1,106 +1,50 @@
 {
-  "updatedAt": "2026-09-14T18:00:00Z",
+  "updatedAt": "2026-12-21T06:15:34Z",
   "articles": [
     {
-      "id": "kia-vw-lanzamientos-2026-09",
-      "title": "Kia y Volkswagen refuerzan su gama eléctrica y familiar para el cierre de 2026",
-      "summary": "Kia incorpora en Europa el K4 Sportswagon, versión familiar de su compacto coreano, junto a una actualización del Niro. Volkswagen suma el ID.Polo, un utilitario eléctrico con el diseño de su homólogo de combustión. Ambos lanzamientos llegan antes del Salón de París, que se celebra del 12 al 18 de octubre.",
-      "category": "lanzamientos",
-      "sourceName": "Motor1 España",
-      "sourceUrl": "https://es.motor1.com/news/784614/novedades-2026-calendario-completo-meses/",
-      "publishedAt": "2026-09-08T09:00:00Z",
-      "imageUrl": "https://uploads.vw-mms.de/system/production/images/vwn/088/546/images/4f07fd4677c95e405654e3ffdd25c5742639086f/DB2026AU00764_web_1600.jpg",
-      "imageCredit": "Foto: Volkswagen Newsroom"
-    },
-    {
-      "id": "espana-oleada-estrenos-2026-09",
-      "title": "Las marcas preparan una oleada de estrenos en España antes de fin de año",
-      "summary": "Varios fabricantes adelantan el lanzamiento de nuevos modelos en el mercado español para cerrar 2026 con mejor cuota, un movimiento que ya está afectando a los precios de las gamas actuales. La estrategia coincide con la respuesta del sector europeo al avance de las marcas chinas en el continente.",
-      "category": "lanzamientos",
-      "sourceName": "El Independiente",
-      "sourceUrl": "https://www.elindependiente.com/economia/2026/09/12/marcas-coches-aluvion-nuevos-modelos-espana-para-cerrar-2026/",
-      "publishedAt": "2026-09-12T07:30:00Z"
-    },
-    {
-      "id": "vw-jlr-recortes-2026-09",
-      "title": "Volkswagen y Jaguar Land Rover aceleran los recortes de empleo en Europa",
-      "summary": "El consejo de supervisión de Volkswagen aprobó eliminar 50.000 puestos adicionales, que se suman a los recortes anunciados desde finales de 2024, al tiempo que reconvierte su planta de Osnabrück a producción de defensa para salvar cerca de 1.400 empleos. Jaguar Land Rover confirmó por su parte 4.000 despidos en dos años y fabricará el nuevo Range Rover Electric en las líneas ya existentes de Solihull.",
-      "category": "manufactura",
-      "sourceName": "Automotive World",
-      "sourceUrl": "https://www.automotiveworld.com/intelligence-briefs/automotive-manufacturing-intelligence-brief-september-10-2026/",
-      "publishedAt": "2026-09-10T10:00:00Z"
-    },
-    {
-      "id": "acea-260-plantas-2026-09",
-      "title": "La UE y el Reino Unido mantienen 260 plantas de montaje de automóviles",
-      "summary": "El mapa interactivo de la patronal europea ACEA contabiliza 260 fábricas de ensamblaje y producción de automóviles operativas en la Unión Europea y el Reino Unido, una fotografía de la capacidad industrial del sector en plena reestructuración por la transición eléctrica y la competencia china.",
-      "category": "manufactura",
-      "sourceName": "ACEA",
-      "sourceUrl": "https://www.acea.auto/figure/interactive-map-automobile-assembly-and-production-plants-in-europe/",
-      "publishedAt": "2026-09-11T12:00:00Z"
-    },
-    {
-      "id": "china-cuota-europa-2026-07",
-      "title": "Las marcas chinas rozan el 10% de cuota en Europa mientras BMW, Mercedes y Volkswagen recortan previsiones",
-      "summary": "Pese a los aranceles, los fabricantes chinos han ampliado su presencia en el mercado europeo hasta acercarse al 10% de cuota, apoyados en una ventaja de costes y en su oferta de software. En paralelo, BMW, Mercedes-Benz y Volkswagen han rebajado sus previsiones de beneficio para 2026 pese a que las ventas del sector suben.",
+      "id": "stellantis-jpmorgan-infraponderar-2026-12",
+      "title": "JPMorgan rebaja a Stellantis a 'infraponderar' y hunde su precio objetivo hasta los 2 euros",
+      "summary": "JPMorgan degradó su recomendación sobre Stellantis de neutral a infraponderar y redujo su precio objetivo de 6 a 2 euros, lo que provocó una caída cercana al 5% en la cotización del fabricante. El banco recortó además sus estimaciones de beneficio por acción para 2026 y 2027 en torno a un 18% de media, hasta quedar muy por debajo del consenso del mercado. La decisión refleja la preocupación de los analistas por el impacto de los recortes de producción en la recuperación de los márgenes del grupo.",
       "category": "mercado",
-      "sourceName": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/neilwinton/2026/07/09/european-new-car-sales-strong-but-china-reaping-the-benefits/",
-      "publishedAt": "2026-07-09T08:00:00Z"
+      "sourceName": "ABC Bourse",
+      "sourceUrl": "https://www.abcbourse.com/marches/stellantis-degrade-a-sous-ponderer-par-jpmorgan-l-objectif-sabre-a-2-euros_707888",
+      "publishedAt": "2026-12-18T16:00:00Z"
     },
     {
-      "id": "ventas-europa-h1-2026",
-      "title": "El mercado europeo de coches crece un 6,1% en el primer semestre",
-      "summary": "Las matriculaciones en Europa alcanzaron 7.232.066 unidades en el primer semestre de 2026, un 6,1% más que un año antes, con los eléctricos de batería llegando al 22,2% de las ventas. Volkswagen y Stellantis se mantuvieron como los grupos más vendidos, con Skoda, Toyota y BMW entre las marcas más fuertes.",
-      "category": "ventas",
-      "sourceName": "Best Selling Cars",
-      "sourceUrl": "https://www.best-selling-cars.com/europe/2026-june-first-half-europe-best-selling-car-manufacturers-and-brands/",
-      "publishedAt": "2026-07-05T09:00:00Z"
-    },
-    {
-      "id": "latam-ventas-2026-09",
-      "title": "Latinoamérica vende un 12% más de coches y México firma su mejor semestre desde 2005",
-      "summary": "La región comercializó 3.827.366 vehículos en los primeros siete meses de 2026, un 12,2% más que en 2025, con México en segundo lugar del ranking regional. Solo en el primer semestre, México vendió 754.394 vehículos ligeros nuevos, un 5,3% más interanual.",
-      "category": "ventas",
-      "sourceName": "El Tiempo Monclova",
-      "sourceUrl": "https://eltiempomx.com/noticia/2026/ventas-de-autos-crecen-en-latinoamerica-mexico-ocupa-el-segundo-lugar-regional.html",
-      "publishedAt": "2026-09-05T11:00:00Z"
-    },
-    {
-      "id": "brasil-mexico-produccion-2026-08",
-      "title": "Brasil prevé cerrar 2026 cerca de los 3 millones de matriculaciones",
-      "summary": "Brasil patentó 1.359.127 vehículos en el primer semestre de 2026, lo que ha llevado a fabricantes y concesionarios a revisar al alza sus previsiones anuales hacia un nivel no visto desde 2014. México, por su parte, produjo 969.294 unidades en el primer trimestre, un 0,5% más que un año antes.",
+      "id": "espana-electricos-superan-combustion-diciembre-2026",
+      "title": "Los coches eléctricos superan por primera vez a gasolina y diésel juntos en España en diciembre",
+      "summary": "Datos provisionales de la DGT hasta mediados de diciembre sitúan la cuota de los eléctricos puros en España en torno al 18,4%, superando por primera vez en un mes a la suma de matriculaciones de gasolina y diésel. Tesla lidera el ranking de marcas con unas 1.323 unidades matriculadas, seguida de BYD, Mercedes-Benz, Leapmotor y Geely. El dato confirma la aceleración de la demanda eléctrica en España en la recta final de 2026.",
       "category": "estadisticas",
-      "sourceName": "Tecnom",
-      "sourceUrl": "https://tecnom.ai/blog/mercado-automotriz-mexico-2026",
-      "publishedAt": "2026-08-20T10:00:00Z"
+      "sourceName": "Somos Eléctricos",
+      "sourceUrl": "https://www.somoselectricos.com/coches-electricos/coches-electricos-superan-gasolina-diesel-juntos-espana-tesla-arrasa-diciembre/20261217092036066213.html",
+      "publishedAt": "2026-12-17T09:20:36Z"
     },
     {
-      "id": "china-supera-japon-europa-2026-09",
-      "title": "Las marcas chinas superan por primera vez a las japonesas en ventas en Europa",
-      "summary": "En mayo, los fabricantes chinos vendieron en Europa más coches de pasajeros que sus rivales japoneses por primera vez, impulsados por el fuerte desempeño internacional de BYD. El adelantamiento confirma el rápido avance de las marcas chinas en un mercado donde Japón llevaba décadas como referencia.",
+      "id": "corea-hyundai-kia-ahorro-fiscal-electricos-2026-12",
+      "title": "Hyundai y Kia trasladarán a los compradores parte del ahorro fiscal por fabricar eléctricos en Corea del Sur",
+      "summary": "Hyundai y Kia firmaron en Seúl un memorando con el Ministerio de Comercio, Industria y Energía de Corea del Sur para repercutir en el precio de venta parte del nuevo crédito fiscal a la producción nacional de vehículos eléctricos a partir de 2027. El límite de las subvenciones públicas por unidad bajará de 53 a 50 millones de wones el próximo año, por lo que ambas marcas compensarán parte de esa reducción. Además, anunciaron un programa de cooperación con proveedores valorado en unos 8,5 billones de wones (unos 6.500 millones de dólares) hasta 2030 para apoyar su electrificación.",
       "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/chinese-automakers-overtake-japanese-rivals-in-europe-despite-ev-tariffs",
-      "publishedAt": "2026-09-09T06:00:00Z"
+      "sourceName": "Electrek",
+      "sourceUrl": "https://electrek.co/2026/12/14/hyundai-kia-offer-bigger-ev-incentives-tesla-byd-shake-up-home-turf/",
+      "publishedAt": "2026-12-14T14:00:00Z"
     },
     {
-      "id": "china-hibridos-japon-2026-09",
-      "title": "China desafía a Japón en híbridos, su terreno tradicional",
-      "summary": "Los fabricantes chinos están impulsando modelos híbridos para disputar a las marcas japonesas un segmento que estas dominaban desde hace años, en un giro estratégico dentro de la competencia asiática por la electrificación. El movimiento se suma al avance chino en baterías e inteligencia artificial aplicada al vehículo.",
-      "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/china-bets-on-hybrid-vehicles-in-challenge-to-japan-s-global-lead",
-      "publishedAt": "2026-09-11T06:30:00Z"
-    },
-    {
-      "id": "eeuu-aranceles-coste-2026-09",
-      "title": "Los aranceles a los coches ya han costado 30.000 millones de dólares a los fabricantes en EE. UU.",
-      "summary": "Los gravámenes sobre vehículos importados y componentes han encarecido el precio medio de los automóviles en Estados Unidos un 10,4%, con subidas de hasta 8.900 dólares en modelos importados. Fabricantes y proveedores ya preparan su respuesta a nuevas decisiones arancelarias previstas para lo que resta de año.",
+      "id": "argentina-cupo-electricos-2027-2026-12",
+      "title": "Argentina abre un cupo de 50.000 vehículos eléctricos e híbridos con arancel cero para 2027",
+      "summary": "El Gobierno argentino publicó la Disposición 531/2026, que reparte entre terminales e importadores un cupo de 50.000 unidades de vehículos electrificados que podrán ingresar al país sin el arancel extrazona del 35% durante 2027. Stellantis, Ford, BYD y Tesla concentran juntas cerca del 77% del cupo asignado, unas 38.700 unidades. La medida busca sostener la oferta de híbridos y eléctricos mientras la industria local negocia su propia transición hacia la electrificación.",
       "category": "mercado",
-      "sourceName": "CBT News",
-      "sourceUrl": "https://www.cbtnews.com/auto-tariffs-add-30-billion-in-costs/",
-      "publishedAt": "2026-09-02T14:00:00Z"
+      "sourceName": "Infozona",
+      "sourceUrl": "https://www.infozona.com.ar/autos-electricos-e-hibridos-el-gobierno-abrio-un-cupo-de-50-000-unidades-con-arancel-0-para-2027/",
+      "publishedAt": "2026-12-17T15:00:00Z"
+    },
+    {
+      "id": "renault-douai-500000-electricos-2026-12",
+      "title": "La planta de Renault en Douai alcanza los 500.000 eléctricos fabricados y roza el límite de su capacidad",
+      "summary": "La fábrica francesa de Renault en Douai, reconvertida hace tres años para la producción eléctrica, ha fabricado ya 500.000 vehículos, de los que 200.000 corresponden al Renault 5 E-Tech. La planta ensambla actualmente unos 1.130 coches al día, frente a los 400 de hace tres años, y funciona cerca del límite de su capacidad industrial. El grupo atribuye el repunte a la fuerte demanda de sus modelos eléctricos de gama baja y media en Europa.",
+      "category": "manufactura",
+      "sourceName": "Electrive",
+      "sourceUrl": "https://www.electrive.com/2026/12/17/renault-increases-production-in-douai-to-1130-vehicles-per-day/",
+      "publishedAt": "2026-12-17T10:00:00Z"
     }
   ]
 }
