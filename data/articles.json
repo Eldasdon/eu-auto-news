@@ -1,106 +1,50 @@
 {
-  "updatedAt": "2026-09-14T18:00:00Z",
+  "updatedAt": "2026-12-25T06:15:00Z",
   "articles": [
     {
-      "id": "kia-vw-lanzamientos-2026-09",
-      "title": "Kia y Volkswagen refuerzan su gama eléctrica y familiar para el cierre de 2026",
-      "summary": "Kia incorpora en Europa el K4 Sportswagon, versión familiar de su compacto coreano, junto a una actualización del Niro. Volkswagen suma el ID.Polo, un utilitario eléctrico con el diseño de su homólogo de combustión. Ambos lanzamientos llegan antes del Salón de París, que se celebra del 12 al 18 de octubre.",
-      "category": "lanzamientos",
-      "sourceName": "Motor1 España",
-      "sourceUrl": "https://es.motor1.com/news/784614/novedades-2026-calendario-completo-meses/",
-      "publishedAt": "2026-09-08T09:00:00Z",
-      "imageUrl": "https://uploads.vw-mms.de/system/production/images/vwn/088/546/images/4f07fd4677c95e405654e3ffdd25c5742639086f/DB2026AU00764_web_1600.jpg",
-      "imageCredit": "Foto: Volkswagen Newsroom"
-    },
-    {
-      "id": "espana-oleada-estrenos-2026-09",
-      "title": "Las marcas preparan una oleada de estrenos en España antes de fin de año",
-      "summary": "Varios fabricantes adelantan el lanzamiento de nuevos modelos en el mercado español para cerrar 2026 con mejor cuota, un movimiento que ya está afectando a los precios de las gamas actuales. La estrategia coincide con la respuesta del sector europeo al avance de las marcas chinas en el continente.",
-      "category": "lanzamientos",
-      "sourceName": "El Independiente",
-      "sourceUrl": "https://www.elindependiente.com/economia/2026/09/12/marcas-coches-aluvion-nuevos-modelos-espana-para-cerrar-2026/",
-      "publishedAt": "2026-09-12T07:30:00Z"
-    },
-    {
-      "id": "vw-jlr-recortes-2026-09",
-      "title": "Volkswagen y Jaguar Land Rover aceleran los recortes de empleo en Europa",
-      "summary": "El consejo de supervisión de Volkswagen aprobó eliminar 50.000 puestos adicionales, que se suman a los recortes anunciados desde finales de 2024, al tiempo que reconvierte su planta de Osnabrück a producción de defensa para salvar cerca de 1.400 empleos. Jaguar Land Rover confirmó por su parte 4.000 despidos en dos años y fabricará el nuevo Range Rover Electric en las líneas ya existentes de Solihull.",
-      "category": "manufactura",
-      "sourceName": "Automotive World",
-      "sourceUrl": "https://www.automotiveworld.com/intelligence-briefs/automotive-manufacturing-intelligence-brief-september-10-2026/",
-      "publishedAt": "2026-09-10T10:00:00Z"
-    },
-    {
-      "id": "acea-260-plantas-2026-09",
-      "title": "La UE y el Reino Unido mantienen 260 plantas de montaje de automóviles",
-      "summary": "El mapa interactivo de la patronal europea ACEA contabiliza 260 fábricas de ensamblaje y producción de automóviles operativas en la Unión Europea y el Reino Unido, una fotografía de la capacidad industrial del sector en plena reestructuración por la transición eléctrica y la competencia china.",
-      "category": "manufactura",
-      "sourceName": "ACEA",
-      "sourceUrl": "https://www.acea.auto/figure/interactive-map-automobile-assembly-and-production-plants-in-europe/",
-      "publishedAt": "2026-09-11T12:00:00Z"
-    },
-    {
-      "id": "china-cuota-europa-2026-07",
-      "title": "Las marcas chinas rozan el 10% de cuota en Europa mientras BMW, Mercedes y Volkswagen recortan previsiones",
-      "summary": "Pese a los aranceles, los fabricantes chinos han ampliado su presencia en el mercado europeo hasta acercarse al 10% de cuota, apoyados en una ventaja de costes y en su oferta de software. En paralelo, BMW, Mercedes-Benz y Volkswagen han rebajado sus previsiones de beneficio para 2026 pese a que las ventas del sector suben.",
-      "category": "mercado",
-      "sourceName": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/neilwinton/2026/07/09/european-new-car-sales-strong-but-china-reaping-the-benefits/",
-      "publishedAt": "2026-07-09T08:00:00Z"
-    },
-    {
-      "id": "ventas-europa-h1-2026",
-      "title": "El mercado europeo de coches crece un 6,1% en el primer semestre",
-      "summary": "Las matriculaciones en Europa alcanzaron 7.232.066 unidades en el primer semestre de 2026, un 6,1% más que un año antes, con los eléctricos de batería llegando al 22,2% de las ventas. Volkswagen y Stellantis se mantuvieron como los grupos más vendidos, con Skoda, Toyota y BMW entre las marcas más fuertes.",
-      "category": "ventas",
-      "sourceName": "Best Selling Cars",
-      "sourceUrl": "https://www.best-selling-cars.com/europe/2026-june-first-half-europe-best-selling-car-manufacturers-and-brands/",
-      "publishedAt": "2026-07-05T09:00:00Z"
-    },
-    {
-      "id": "latam-ventas-2026-09",
-      "title": "Latinoamérica vende un 12% más de coches y México firma su mejor semestre desde 2005",
-      "summary": "La región comercializó 3.827.366 vehículos en los primeros siete meses de 2026, un 12,2% más que en 2025, con México en segundo lugar del ranking regional. Solo en el primer semestre, México vendió 754.394 vehículos ligeros nuevos, un 5,3% más interanual.",
-      "category": "ventas",
-      "sourceName": "El Tiempo Monclova",
-      "sourceUrl": "https://eltiempomx.com/noticia/2026/ventas-de-autos-crecen-en-latinoamerica-mexico-ocupa-el-segundo-lugar-regional.html",
-      "publishedAt": "2026-09-05T11:00:00Z"
-    },
-    {
-      "id": "brasil-mexico-produccion-2026-08",
-      "title": "Brasil prevé cerrar 2026 cerca de los 3 millones de matriculaciones",
-      "summary": "Brasil patentó 1.359.127 vehículos en el primer semestre de 2026, lo que ha llevado a fabricantes y concesionarios a revisar al alza sus previsiones anuales hacia un nivel no visto desde 2014. México, por su parte, produjo 969.294 unidades en el primer trimestre, un 0,5% más que un año antes.",
+      "id": "dinamarca-objetivo-electricos-2030-adelantado",
+      "title": "Dinamarca alcanza su objetivo de coches eléctricos de 2030 con tres años de antelación",
+      "summary": "Dinamarca ha superado los 775.000 turismos eléctricos que se había fijado como meta para 2030, al contabilizar alrededor de 777.000 unidades circulando a mediados de diciembre. El hito se cumple incluso con el criterio más estricto que el Gobierno adoptó después, que ya no computa los híbridos enchufables. En noviembre, los eléctricos puros llegaron al 90,4% de las matriculaciones de turismos nuevos del país, según Mobility Denmark. Un grupo de expertos debe presentar antes de finales de marzo un informe sobre la fiscalidad del automóvil, ante la progresiva reducción de los incentivos a la compra.",
       "category": "estadisticas",
-      "sourceName": "Tecnom",
-      "sourceUrl": "https://tecnom.ai/blog/mercado-automotriz-mexico-2026",
-      "publishedAt": "2026-08-20T10:00:00Z"
+      "sourceName": "Electrive",
+      "sourceUrl": "https://www.electrive.com/2026/12/21/denmark-reaches-2030-electric-car-target-three-years-early",
+      "publishedAt": "2026-12-21T12:00:00Z"
     },
     {
-      "id": "china-supera-japon-europa-2026-09",
-      "title": "Las marcas chinas superan por primera vez a las japonesas en ventas en Europa",
-      "summary": "En mayo, los fabricantes chinos vendieron en Europa más coches de pasajeros que sus rivales japoneses por primera vez, impulsados por el fuerte desempeño internacional de BYD. El adelantamiento confirma el rápido avance de las marcas chinas en un mercado donde Japón llevaba décadas como referencia.",
+      "id": "tesla-cybercab-primera-entrega-privada",
+      "title": "Tesla entrega su primer Cybercab a un cliente particular en Austin",
+      "summary": "Tesla entregó el 23 de diciembre su primer Cybercab a un comprador particular en Austin (Texas), dentro de un grupo reducido de clientes invitados a adquirir el robotaxi sin volante ni pedales por un precio base de 29.990 dólares. El vehículo condujo de forma autónoma desde la fábrica hasta el domicilio del propietario. Su uso exige además una suscripción mensual de 299 dólares al software de conducción autónoma de la compañía. La entrega llega mientras sigue abierta una investigación federal sobre si el Cybercab cumple los estándares de seguridad exigidos a los vehículos de calle.",
+      "category": "lanzamientos",
+      "sourceName": "InsideEVs",
+      "sourceUrl": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "china-ventas-turismos-caida-diciembre-2026",
+      "title": "Las ventas minoristas de turismos en China caen un 15% interanual en la primera quincena de diciembre",
+      "summary": "Las ventas minoristas de turismos en China cayeron un 15% interanual entre el 1 y el 20 de diciembre, hasta 1,035 millones de unidades, según datos de la asociación de fabricantes CPCA, aunque suben un 18% frente al mismo tramo de noviembre. El acumulado del año hasta esa fecha se sitúa en 17,74 millones de unidades, un 22% por debajo de 2025. Las ventas mayoristas acumuladas también retroceden, un 6% interanual, mientras los inventarios del sector equivalen a unos 65 días de ventas futuras.",
       "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/chinese-automakers-overtake-japanese-rivals-in-europe-despite-ev-tariffs",
-      "publishedAt": "2026-09-09T06:00:00Z"
+      "sourceName": "Metal.com (datos CPCA)",
+      "sourceUrl": "https://news.metal.com/newscontent/VIUAOHFSLZ4MNWK2YETT6EGETFPEQJDRGKQ4ZOQ-china-passenger-vehicle-sales-down-15-yoy-up-18-mom-in-december-1-20-period",
+      "publishedAt": "2026-12-23T06:00:00Z"
     },
     {
-      "id": "china-hibridos-japon-2026-09",
-      "title": "China desafía a Japón en híbridos, su terreno tradicional",
-      "summary": "Los fabricantes chinos están impulsando modelos híbridos para disputar a las marcas japonesas un segmento que estas dominaban desde hace años, en un giro estratégico dentro de la competencia asiática por la electrificación. El movimiento se suma al avance chino en baterías e inteligencia artificial aplicada al vehículo.",
-      "category": "asia",
-      "sourceName": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/business/automobiles/china-bets-on-hybrid-vehicles-in-challenge-to-japan-s-global-lead",
-      "publishedAt": "2026-09-11T06:30:00Z"
+      "id": "ricardo-proveedor-motores-mclaren-venta",
+      "title": "Ricardo, el proveedor de motores de McLaren, sale a la venta",
+      "summary": "La compañía británica Ricardo, que fabrica los motores V6 y V8 de McLaren Automotive desde 2011, ha sido puesta en venta por su propietaria canadiense, la consultora de ingeniería WSP, según informó Motor1 el 22 de diciembre. Ni WSP ni McLaren han explicado cómo afectaría una eventual venta al suministro de motores ni a los planes de McLaren de fabricar sus propios propulsores en el futuro. El acuerdo vigente entre ambas empresas, renovado en 2023, cubre versiones híbridas y no híbridas del V8.",
+      "category": "manufactura",
+      "sourceName": "Motor1",
+      "sourceUrl": "https://motor1.com/news/819794/mclaren-engine-build-ricardo-sale/",
+      "publishedAt": "2026-12-22T10:00:00Z"
     },
     {
-      "id": "eeuu-aranceles-coste-2026-09",
-      "title": "Los aranceles a los coches ya han costado 30.000 millones de dólares a los fabricantes en EE. UU.",
-      "summary": "Los gravámenes sobre vehículos importados y componentes han encarecido el precio medio de los automóviles en Estados Unidos un 10,4%, con subidas de hasta 8.900 dólares en modelos importados. Fabricantes y proveedores ya preparan su respuesta a nuevas decisiones arancelarias previstas para lo que resta de año.",
-      "category": "mercado",
-      "sourceName": "CBT News",
-      "sourceUrl": "https://www.cbtnews.com/auto-tariffs-add-30-billion-in-costs/",
-      "publishedAt": "2026-09-02T14:00:00Z"
+      "id": "audi-concept-c-prototipo-pruebas-2026-12",
+      "title": "El Audi Concept C, sucesor eléctrico del TT, es fotografiado en pruebas de carretera",
+      "summary": "Un prototipo camuflado del Audi Concept C, considerado el sucesor eléctrico del TT, ha sido fotografiado circulando en pruebas por carreteras abiertas cerca de Ingolstadt (Alemania), según recogió Motor1 el 23 de diciembre. El modelo de producción, previsto para 2027, se fabricará en la planta de pequeñas series de Böllinger Höfe. Audi confirmó en abril que el coche usará una plataforma eléctrica de altas prestaciones suministrada por Porsche, y las imágenes de las pruebas muestran una carrocería muy similar a la del concept car mostrado el año anterior.",
+      "category": "lanzamientos",
+      "sourceName": "Motor1",
+      "sourceUrl": "https://motor1.com/news/819831/audi-sports-car-spy-video/",
+      "publishedAt": "2026-12-23T14:00:00Z"
     }
   ]
 }
